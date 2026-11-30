@@ -4859,3 +4859,100 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.11.30-04.36.12:360][750]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.11.30-04.36.12:360][750]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
 [2026.11.30-04.36.12:396][750]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/SourceControl/UncontrolledChangelists.json
+[2026.11.30-04.37.42:201][228]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2097.107666
+[2026.11.30-04.37.43:201][231]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-04.37.43:201][231]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2097.779541, Update Interval: 311.028778
+[2026.11.30-04.38.50:989][ 86]Cmd: DELETE
+[2026.11.30-04.38.50:989][ 86]Cmd: ACTOR DELETE
+[2026.11.30-04.38.51:010][ 86]LogEditorActor: Deleted Actor: eelClass_C
+[2026.11.30-04.38.51:047][ 86]LogUObjectHash: Compacting FUObjectHashTables data took   1.24ms
+[2026.11.30-04.38.51:050][ 86]LogEditorActor: Deleted 1 Actors (0.058 secs)
+[2026.11.30-04.38.52:664][275]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.30-04.38.52:672][275]LogContentBundle: [MainMap(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.11.30-04.38.52:672][275]LogWorldPartition: Display: GenerateStreaming for 'MainMap' started...
+[2026.11.30-04.38.52:673][275]LogWorldPartition: Display: GenerateStreaming for 'MainMap' took 714 us (total: 1.383 ms)
+[2026.11.30-04.38.52:673][275]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.30-04.38.52:673][275]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.30-04.38.52:673][275]LogPlayLevel: Creating play world package: /Game/UEDPIE_0_MainMap
+[2026.11.30-04.38.52:676][275]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.11.30-04.38.52:676][275]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 275 us (total: 547 us)
+[2026.11.30-04.38.52:677][275]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003296s)
+[2026.11.30-04.38.52:677][275]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MainMap.MainMap to /Game/UEDPIE_0_MainMap.MainMap (0.003332s)
+[2026.11.30-04.38.52:703][275]LogUObjectHash: Compacting FUObjectHashTables data took   1.17ms
+[2026.11.30-04.38.52:705][275]LogChaosDD: Creating Chaos Debug Draw Scene for world MainMap
+[2026.11.30-04.38.52:707][275]LogWorldPartition: ULevel::OnLevelLoaded(MainMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.11.30-04.38.52:707][275]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.11.30-04.38.52:707][275]LogWorldPartition: UWorldPartition::Initialize : World = /Game/UEDPIE_0_MainMap.MainMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.11.30-04.38.52:707][275]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.11.30-04.38.52:707][275]LogWorldPartition: Display: WorldPartition initialize took 789 us (total: 470.899 ms)
+[2026.11.30-04.38.52:708][275]LogPlayLevel: PIE: World Init took: (0.002967s)
+[2026.11.30-04.38.52:708][275]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.11.30-04.38.52:708][275]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.30-04.38.52:708][275]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.30-04.38.52:708][275]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.30-04.38.52:708][275]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.30-04.38.52:708][275]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.30-04.38.52:708][275]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.30-04.38.52:708][275]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.30-04.38.52:708][275]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.30-04.38.52:708][275]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.30-04.38.52:708][275]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.30-04.38.52:708][275]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.30-04.38.52:708][275]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.30-04.38.52:708][275]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.30-04.38.52:712][275]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (CORSAIR HS80 RGB USB Gaming Headset)'
+[2026.11.30-04.38.52:712][275]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (CORSAIR HS80 RGB USB Gaming Headset)'
+[2026.11.30-04.38.52:713][275]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (CORSAIR HS80 RGB USB Gaming Headset)'
+[2026.11.30-04.38.52:714][275]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (CORSAIR HS80 RGB USB Gaming Headset)'
+[2026.11.30-04.38.52:714][275]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (CORSAIR HS80 RGB USB Gaming Headset)'
+[2026.11.30-04.38.52:715][275]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (CORSAIR HS80 RGB USB Gaming Headset)'
+[2026.11.30-04.38.52:719][275]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.30-04.38.52:719][275]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.30-04.38.52:719][275]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.30-04.38.52:721][275]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.30-04.38.52:724][275]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.30-04.38.52:724][275]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.30-04.38.52:724][275]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.30-04.38.52:724][275]LogAudioMixer: Display: Using Audio Hardware Device Speakers (CORSAIR HS80 RGB USB Gaming Headset)
+[2026.11.30-04.38.52:724][275]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.30-04.38.52:724][275]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.30-04.38.52:724][275]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.30-04.38.52:725][275]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.11.30-04.38.52:727][275]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.11.30-04.38.52:729][275]LogInit: FAudioDevice initialized with ID 3.
+[2026.11.30-04.38.52:729][275]LogAudio: Display: Audio Device (ID: 3) registered with world 'MainMap'.
+[2026.11.30-04.38.52:729][275]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2026.11.30-04.38.52:729][275]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-04.38.52:733][275]LogLoad: Game class is 'GameModeBase'
+[2026.11.30-04.38.52:733][275]LogWorld: Bringing World /Game/UEDPIE_0_MainMap.MainMap up for play (max tick rate 0) at 2026.11.29-23.38.52
+[2026.11.30-04.38.52:733][275]LogWorld: Bringing up level for play took: 0.000591
+[2026.11.30-04.38.52:736][275]LogOnline: OSS: Created online subsystem instance for: :Context_7
+[2026.11.30-04.38.52:737][275]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.30-04.38.52:738][275]LogStreaming: Display: FlushAsyncLoading(977,976,975,965,966,967,968,969,970,971,972,973,974): 13 QueuedPackages, 0 AsyncPackages
+[2026.11.30-04.38.52:761][275]PIE: Server logged in
+[2026.11.30-04.38.52:762][275]PIE: Play in editor total start time 0.09 seconds.
+[2026.11.30-04.38.52:811][276]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.11.30-04.39.52:740][451]Cmd: DebugManager.CycleToPreviousColumn
+[2026.11.30-04.40.17:001][358]Cmd: DebugManager.CycleToPreviousColumn
+[2026.11.30-04.40.18:453][527]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-04.40.18:453][527]LogWorld: BeginTearingDown for /Game/UEDPIE_0_MainMap
+[2026.11.30-04.40.18:453][527]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.11.30-04.40.18:454][527]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2026.11.30-04.40.18:454][527]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-04.40.18:454][527]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/UEDPIE_0_MainMap.MainMap
+[2026.11.30-04.40.18:455][527]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.30-04.40.18:461][527]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.30-04.40.18:490][527]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.30-04.40.18:490][527]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2026.11.30-04.40.18:490][527]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=3, StreamState=4
+[2026.11.30-04.40.18:499][527]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.30-04.40.18:506][527]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2026.11.30-04.40.18:530][528]LogPlayLevel: Display: Destroying online subsystem :Context_7
+[2026.11.30-04.40.26:946][518]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.30-04.40.27:040][518]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2026.11.30-04.40.27:067][518]LogUObjectHash: Compacting FUObjectHashTables data took   0.48ms
+[2026.11.30-04.40.27:093][518]LogUObjectHash: Compacting FUObjectHashTables data took   0.55ms
+[2026.11.30-04.40.27:103][518]LogFileHelpers: InternalPromptForCheckoutAndSave took 157.167 ms (total: 37.1 sec)
+[2026.11.30-04.40.27:148][518]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/SourceControl/UncontrolledChangelists.json
