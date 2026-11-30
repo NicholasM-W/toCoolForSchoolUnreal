@@ -4803,3 +4803,59 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.11.30-04.31.12:520][812]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1707.427612
 [2026.11.30-04.31.13:520][815]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.11.30-04.31.13:521][815]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1708.094360, Update Interval: 334.694061
+[2026.11.30-04.36.12:160][750]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.30-04.36.12:208][750]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/8/7K/AALPXM0X7MJT0OZFD4FRAH
+[2026.11.30-04.36.12:216][750]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/8/7K/AALPXM0X7MJT0OZFD4FRAH
+[2026.11.30-04.36.12:216][750]LogSavePackage: Moving '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/AALPXM0X7MJT0OZFD4FRAH567F971A40599AD1316EEC99CA07DE63.tmp' to '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/8/7K/AALPXM0X7MJT0OZFD4FRAH.uasset'
+[2026.11.30-04.36.12:217][750]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/8/D1/GAUUZJJOYFFZ95S3JLPVJ1
+[2026.11.30-04.36.12:224][750]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/8/D1/GAUUZJJOYFFZ95S3JLPVJ1
+[2026.11.30-04.36.12:224][750]LogSavePackage: Moving '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/GAUUZJJOYFFZ95S3JLPVJ11F5E70B448543BF82A49958D58228244.tmp' to '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/8/D1/GAUUZJJOYFFZ95S3JLPVJ1.uasset'
+[2026.11.30-04.36.12:225][750]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/C/0K/U26MT8II0GJ1NDOGHCJGGM
+[2026.11.30-04.36.12:231][750]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/C/0K/U26MT8II0GJ1NDOGHCJGGM
+[2026.11.30-04.36.12:231][750]LogSavePackage: Moving '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/U26MT8II0GJ1NDOGHCJGGM10BA25374B301AD8F50828AA767EA1ED.tmp' to '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/C/0K/U26MT8II0GJ1NDOGHCJGGM.uasset'
+[2026.11.30-04.36.12:232][750]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/D/I9/525AQXQV6DTP6NB1O6DAPP
+[2026.11.30-04.36.12:238][750]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/D/I9/525AQXQV6DTP6NB1O6DAPP
+[2026.11.30-04.36.12:238][750]LogSavePackage: Moving '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/525AQXQV6DTP6NB1O6DAPPFE13460447B0EA531DE8B5A3EE70136F.tmp' to '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/D/I9/525AQXQV6DTP6NB1O6DAPP.uasset'
+[2026.11.30-04.36.12:239][750]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/E/AP/S14NO5M0UE7P8LJO1MM16E
+[2026.11.30-04.36.12:244][750]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/E/AP/S14NO5M0UE7P8LJO1MM16E
+[2026.11.30-04.36.12:245][750]LogSavePackage: Moving '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/S14NO5M0UE7P8LJO1MM16E571B4F8C49E0F593F9BA519ED7F6EEAC.tmp' to '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/E/AP/S14NO5M0UE7P8LJO1MM16E.uasset'
+[2026.11.30-04.36.12:246][750]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/4/Y7/3YRAWL6ESNGCJ4R0J0ZWX3
+[2026.11.30-04.36.12:254][750]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/4/Y7/3YRAWL6ESNGCJ4R0J0ZWX3
+[2026.11.30-04.36.12:254][750]LogSavePackage: Moving '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/3YRAWL6ESNGCJ4R0J0ZWX3F25DE0824B18CDB02E777295FDA5647A.tmp' to '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/4/Y7/3YRAWL6ESNGCJ4R0J0ZWX3.uasset'
+[2026.11.30-04.36.12:255][750]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/E/YH/B21X1DQJHMMHSEV69X43T6
+[2026.11.30-04.36.12:261][750]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/E/YH/B21X1DQJHMMHSEV69X43T6
+[2026.11.30-04.36.12:261][750]LogSavePackage: Moving '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/B21X1DQJHMMHSEV69X43T6AC27ACF8488CE01B14F9D8A9BA48DCB5.tmp' to '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/E/YH/B21X1DQJHMMHSEV69X43T6.uasset'
+[2026.11.30-04.36.12:262][750]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/3/4I/UHDGFPZIO2ZOIBM62PW8UY
+[2026.11.30-04.36.12:268][750]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/3/4I/UHDGFPZIO2ZOIBM62PW8UY
+[2026.11.30-04.36.12:268][750]LogSavePackage: Moving '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/UHDGFPZIO2ZOIBM62PW8UYF9639E7547F75B31E0635C9D8D3F9613.tmp' to '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/3/4I/UHDGFPZIO2ZOIBM62PW8UY.uasset'
+[2026.11.30-04.36.12:269][750]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/E/JH/SFMM19666G5HYEQEH5AD8V
+[2026.11.30-04.36.12:274][750]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/E/JH/SFMM19666G5HYEQEH5AD8V
+[2026.11.30-04.36.12:274][750]LogSavePackage: Moving '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/SFMM19666G5HYEQEH5AD8V7F8324D24EB35FA5D3688B99823D6D75.tmp' to '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/E/JH/SFMM19666G5HYEQEH5AD8V.uasset'
+[2026.11.30-04.36.12:276][750]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/6/IX/QC1DK65J5X23SEVO9ZHU9E
+[2026.11.30-04.36.12:281][750]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/6/IX/QC1DK65J5X23SEVO9ZHU9E
+[2026.11.30-04.36.12:281][750]LogSavePackage: Moving '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/QC1DK65J5X23SEVO9ZHU9E772F8AB2495408727B50A99B8BE7AF9C.tmp' to '../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/6/IX/QC1DK65J5X23SEVO9ZHU9E.uasset'
+[2026.11.30-04.36.12:293][750]LogFileHelpers: InternalPromptForCheckoutAndSave took 133.048 ms (total: 36.9 sec)
+[2026.11.30-04.36.12:359][750]LogContentValidation: Enabled validators:
+[2026.11.30-04.36.12:359][750]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.30-04.36.12:359][750]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.11.30-04.36.12:359][750]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.30-04.36.12:359][750]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.30-04.36.12:359][750]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.30-04.36.12:359][750]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.30-04.36.12:359][750]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.30-04.36.12:359][750]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.11.30-04.36.12:359][750]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.11.30-04.36.12:359][750]LogContentValidation: Display: Starting to validate 1 assets (10 associated objects such as actors)
+[2026.11.30-04.36.12:359][750]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.11.30-04.36.12:359][750]AssetCheck: /Game/MainMap Validating asset
+[2026.11.30-04.36.12:359][750]LogContentValidation: Validated asset counts for 9 validators:
+[2026.11.30-04.36.12:359][750]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.11.30-04.36.12:359][750]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.11.30-04.36.12:359][750]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.11.30-04.36.12:359][750]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.11.30-04.36.12:359][750]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.11.30-04.36.12:359][750]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.11.30-04.36.12:359][750]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.11.30-04.36.12:360][750]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.11.30-04.36.12:360][750]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.11.30-04.36.12:396][750]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../GitHub/UnrealAnimations/toCoolForSchoolUnreal/toCoolForSchool/Saved/SourceControl/UncontrolledChangelists.json
