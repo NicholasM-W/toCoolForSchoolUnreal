@@ -1,17 +1,33 @@
-[28084:30252:1124/184728.838:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[28084:30252:1124/184728.894:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[16128:5476:1124/184729.809:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-896250FC5AE065E529E075F0B12ABCF5 will be ignored
-[28084:30252:1124/184732.988:ERROR:device_event_log_impl.cc(196)] [18:47:32.987] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[28084:24128:1124/184735.960:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[28084:24128:1124/184844.453:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
-[28084:30252:1124/184844.550:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
-[28084:30252:1124/184844.551:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
-[28084:30252:1124/184844.551:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
-[28084:30252:1124/184844.551:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,10]
-[28084:30252:1124/184844.557:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
-[28084:30252:1124/184844.557:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
-[28084:30252:1124/184844.557:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
-[28084:30252:1124/184844.557:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,13]
-[28084:30252:1124/184845.919:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
-[28084:30252:1124/184845.919:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
-[28084:30252:1124/195615.542:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[22548:22568:1129/231045.891:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[22548:22144:1129/231045.925:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[22548:22568:1129/231045.951:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[2836:10188:1129/231046.814:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-08BAD829B49DE10685DAC861CA195C69 will be ignored
+[22548:1792:1129/231049.164:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[2764:17464:1129/231208.260:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-411DAC2A7E40BD760B253501B14E8417 will be ignored
+[22548:1792:1129/231214.955:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,9]
+[22548:22568:1129/231215.188:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,9]
+[22548:22568:1129/231215.188:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,9]
+[22548:22568:1129/231215.188:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,9]
+[22548:22568:1129/231215.188:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,9]
+[22548:22568:1129/231215.189:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,12]
+[22548:22568:1129/231215.189:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,12]
+[22548:22568:1129/231215.189:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,12]
+[22548:22568:1129/231215.189:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,12]
+[22548:22568:1129/231216.165:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[22548:22568:1129/231216.165:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[22548:22568:1129/231333.580:ERROR:menu_runner_views_aura.cc(24)] Window handle is required for default OSR context menu.
+[22548:22568:1129/231333.580:ERROR:menu_manager.cc(198)] Default context menu implementation is not available; canceling the menu
+[20132:544:1129/231735.768:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 23
+[20356:20528:1129/231736.324:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame C-6FE8A596C283EA80B37CC93C9E331AD1 will be ignored
+[20132:544:1129/231736.425:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 11
+[22548:1792:1129/231758.209:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,18]
+[22548:22568:1129/231758.218:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,18]
+[22548:22568:1129/231758.219:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,18]
+[22548:22568:1129/231758.219:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,18]
+[22548:22568:1129/231758.219:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,18]
+[22548:22568:1129/231758.220:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,21]
+[22548:22568:1129/231758.220:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,21]
+[22548:22568:1129/231758.220:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,21]
+[22548:22568:1129/231758.220:WARNING:browser_info.cc(345)] Returning a speculative frame for [11,21]
+[22548:22568:1129/231758.621:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[22548:22568:1129/231758.621:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
