@@ -2246,3 +2246,169 @@ LogConfig: CVar [[D3D12.Bindless.ResourceDescriptorHeapSize:32768]] deferred - d
 [2026.12.03-16.40.18:062][956]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
 	PlayerAnimBlueprint_C /Engine/Transient.World_3:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
 	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.29:042][318]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/ClownFishPlayer/BP_PawnController.BP_PawnController
+[2026.12.03-16.41.29:131][318]LogStreaming: Display: FlushAsyncLoading(754): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.03-16.41.30:196][318]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.30:203][318]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.30:211][318]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' with subface index 0 in Game thread.
+[2026.12.03-16.41.30:211][318]LogSlate: Display: Took 0.005831 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K) on Game thread.
+[2026.12.03-16.41.30:211][318]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' subface 0 in Game thread.
+[2026.12.03-16.41.30:211][318]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.03-16.41.30:318][319]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.30:338][320]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.30:366][321]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.30:378][322]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.30:390][323]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.30:401][324]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.30:413][325]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.30:425][326]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.30:436][327]LogScript: Warning: Accessed None trying to read (real) property CallFunc_GetPlayerPawn_ReturnValue in not an UClass
+	PlayerAnimBlueprint_C /Engine/Transient.World_8:PersistentLevel.BP_PawnController_C_0.fishClown1.PlayerAnimBlueprint_C_0
+	Function /Game/ClownFishPlayer/PlayerAnimBlueprint.PlayerAnimBlueprint_C:ExecuteUbergraph_PlayerAnimBlueprint:64X
+[2026.12.03-16.41.56:550][389]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-16.41.56:592][389]LogFileHelpers: Saving Package: /Game/ClownFishPlayer/BP_PawnController
+[2026.12.03-16.41.56:592][389]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/ClownFishPlayer/BP_PawnController] ([2] browsable assets)...
+[2026.12.03-16.41.56:622][389]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ClownFishPlayer/BP_PawnController.BP_PawnController]
+[2026.12.03-16.41.56:622][389]OBJ SavePackage: Finished generating thumbnails for package [/Game/ClownFishPlayer/BP_PawnController]
+[2026.12.03-16.41.56:635][389]LogSavePackage: Moving output files for package: /Game/ClownFishPlayer/BP_PawnController
+[2026.12.03-16.41.56:635][389]LogSavePackage: Moving '../../../../../../Prototyping/toCoolForSchoolUnreal/toCoolForSchoolUnreal/toCoolForSchool/Saved/BP_PawnControllerBFFB6418407A559A934254B296E3652C.tmp' to '../../../../../../Prototyping/toCoolForSchoolUnreal/toCoolForSchoolUnreal/toCoolForSchool/Content/ClownFishPlayer/BP_PawnController.uasset'
+[2026.12.03-16.41.56:641][389]LogFileHelpers: InternalPromptForCheckoutAndSave took 92.272 ms
+[2026.12.03-16.41.56:694][389]LogContentValidation: Enabled validators:
+[2026.12.03-16.41.56:694][389]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-16.41.56:694][389]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-16.41.56:694][389]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-16.41.56:694][389]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-16.41.56:694][389]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-16.41.56:694][389]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-16.41.56:694][389]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-16.41.56:694][389]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-16.41.56:694][389]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-16.41.56:694][389]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.03-16.41.56:694][389]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-16.41.56:694][389]AssetCheck: /Game/ClownFishPlayer/BP_PawnController Validating asset
+[2026.12.03-16.41.56:694][389]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-16.41.56:694][389]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-16.41.56:694][389]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-16.41.56:694][389]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-16.41.56:694][389]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-16.41.56:694][389]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-16.41.56:694][389]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-16.41.56:694][389]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-16.41.56:694][389]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-16.41.56:694][389]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-16.41.56:714][389]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Prototyping/toCoolForSchoolUnreal/toCoolForSchoolUnreal/toCoolForSchool/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.03-16.41.57:706][470]LogBlueprint: Compiling Blueprint '/Game/ClownFishPlayer/BP_PawnController.BP_PawnController'
+[2026.12.03-16.41.57:763][470]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2026.12.03-16.41.58:043][470]LogSlate: External Image Picker: DecompressImage failed
+[2026.12.03-16.42.00:260][633]LogDerivedDataCache: C:/Users/AWills/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:21.050 and deleted 0 files with total size 0 MiB and 37 empty folders. Scanned 11363 files in 11939 folders with total size 244 MiB.
+[2026.12.03-16.42.04:570][995]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.03-16.42.04:590][995]LogContentBundle: [MainMap(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.03-16.42.04:590][995]LogWorldPartition: Display: GenerateStreaming for 'MainMap' started...
+[2026.12.03-16.42.04:591][995]LogWorldPartition: Display: GenerateStreaming for 'MainMap' took 1.307 ms
+[2026.12.03-16.42.04:591][995]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.03-16.42.04:591][995]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.03-16.42.04:596][995]LogOnline: OSS: Created online subsystem instance for: NULL
+[2026.12.03-16.42.04:596][995]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [NULL]
+[2026.12.03-16.42.04:596][995]LogPlayLevel: Creating play world package: /Game/UEDPIE_0_MainMap
+[2026.12.03-16.42.04:601][995]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.03-16.42.04:601][995]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 282 us
+[2026.12.03-16.42.04:601][995]LogPlayLevel: PIE: StaticDuplicateObject took: (0.005433s)
+[2026.12.03-16.42.04:601][995]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MainMap.MainMap to /Game/UEDPIE_0_MainMap.MainMap (0.005469s)
+[2026.12.03-16.42.04:624][995]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.12.03-16.42.04:626][995]LogChaosDD: Creating Chaos Debug Draw Scene for world MainMap
+[2026.12.03-16.42.04:627][995]LogWorldPartition: ULevel::OnLevelLoaded(MainMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.03-16.42.04:627][995]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.03-16.42.04:627][995]LogWorldPartition: UWorldPartition::Initialize : World = /Game/UEDPIE_0_MainMap.MainMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.03-16.42.04:627][995]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.03-16.42.04:629][995]LogWorldPartition: Display: WorldPartition initialize took 1.699 ms (total: 1.42 sec)
+[2026.12.03-16.42.04:629][995]LogPlayLevel: PIE: World Init took: (0.003233s)
+[2026.12.03-16.42.04:629][995]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.12.03-16.42.04:629][995]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.03-16.42.04:629][995]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-16.42.04:629][995]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-16.42.04:629][995]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-16.42.04:629][995]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-16.42.04:629][995]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-16.42.04:629][995]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.03-16.42.04:629][995]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-16.42.04:629][995]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-16.42.04:629][995]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-16.42.04:629][995]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-16.42.04:629][995]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-16.42.04:629][995]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.03-16.42.04:632][995]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Realtek Digital Output (Realtek(R) Audio)'
+[2026.12.03-16.42.04:633][995]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Realtek Digital Output (Realtek(R) Audio)'
+[2026.12.03-16.42.04:634][995]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='DELL U2422H (NVIDIA High Definition Audio)'
+[2026.12.03-16.42.04:639][995]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.03-16.42.04:639][995]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.03-16.42.04:639][995]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.03-16.42.04:640][995]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.03-16.42.04:643][995]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.03-16.42.04:643][995]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.03-16.42.04:643][995]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.03-16.42.04:643][995]LogAudioMixer: Display: Using Audio Hardware Device Realtek Digital Output (Realtek(R) Audio)
+[2026.12.03-16.42.04:643][995]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-16.42.04:643][995]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-16.42.04:643][995]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-16.42.04:643][995]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.12.03-16.42.04:645][995]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.12.03-16.42.04:646][995]LogInit: FAudioDevice initialized with ID 2.
+[2026.12.03-16.42.04:646][995]LogAudio: Display: Audio Device (ID: 2) registered with world 'MainMap'.
+[2026.12.03-16.42.04:646][995]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.03-16.42.04:647][995]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-16.42.04:649][995]LogLoad: Game class is 'RenderToTexture_Game_C'
+[2026.12.03-16.42.04:650][995]LogWorld: Bringing World /Game/UEDPIE_0_MainMap.MainMap up for play (max tick rate 0) at 2026.12.03-11.42.04
+[2026.12.03-16.42.04:650][995]LogWorld: Bringing up level for play took: 0.000496
+[2026.12.03-16.42.04:652][995]LogOnline: OSS: Created online subsystem instance for: :Context_10
+[2026.12.03-16.42.04:652][995]LogWindows: WindowsPlatformFeatures enabled
+[2026.12.03-16.42.04:652][995]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.03-16.42.04:652][995]LogModuleManager: InternalLoadLibrary: 'Voice' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Voice.dll')
+[2026.12.03-16.42.04:653][995]LogModuleManager: InternalLoadLibrary: 'MovieSceneCapture' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MovieSceneCapture.dll')
+[2026.12.03-16.42.04:655][995]LogStreaming: Display: FlushAsyncLoading(1138,1134,1135,1136,1137,990,991,992,993,994,995,996,997,998,999,1000,1001,1002,1003,1004,1005,1006,1007,1008,1009,1010,1011,1012,1013,1014,1015,1016,1017,1018,1019,1020,1021,1022,1023,1024,1025,1026,1027,1028,1029,1030,1031,1032,1033,1034,1035,1036,1037,1038,1039,1040,1041,1042,1043,1044,1045,1046,1047,1048,1049,1050,1051,1052,1053,1054,1055,1056,1057,1058,1059,1060,1061,1062,1063,1064,1065,1066,1067,1068,1069,1070,1071,1072,1073,1074,1075,1076,1077,1078,1079,1080,1081,1082,1083,1084,1085,1086,1087,1088,1089,1090,1091,1092,1093,1094,1095,1096,1097,1098,1099,1100,1101,1102,1103,1104,1105,1106,1107,1108,1109,1110,1111,1112,1113,1114,1115,1116,1117,1118,1119,1120,1121,1122,1123,1124,1125,1126,1127,1128,1129,1130,1131,1132,1133): 149 QueuedPackages, 0 AsyncPackages
+[2026.12.03-16.42.04:696][995]LogGameMode: Display: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.03-16.42.04:696][995]LogGameState: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.03-16.42.04:696][995]LogGameMode: Display: Match State Changed from WaitingToStart to InProgress
+[2026.12.03-16.42.04:697][995]LogGameState: Match State Changed from WaitingToStart to InProgress
+[2026.12.03-16.42.04:697][995]PIE: Server logged in
+[2026.12.03-16.42.04:698][995]PIE: Play in editor total start time 0.108 seconds.
+[2026.12.03-16.42.04:707][995]LogSlate: Display: Font face '../../Content/Slate/Fonts/Roboto-Bold.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.03-16.42.04:737][995]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.03-16.42.04:933][995]LogSlate: External Image Picker: DecompressImage failed
+[2026.12.03-16.42.06:406][ 97]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-16.42.06:406][ 97]LogWorld: BeginTearingDown for /Game/UEDPIE_0_MainMap
+[2026.12.03-16.42.06:406][ 97]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.03-16.42.06:409][ 97]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-16.42.06:409][ 97]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-16.42.06:409][ 97]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/UEDPIE_0_MainMap.MainMap
+[2026.12.03-16.42.06:410][ 97]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.03-16.42.06:413][ 97]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-16.42.06:440][ 97]LogAudio: Display: Audio Device unregistered from world 'MainMap'.
+[2026.12.03-16.42.06:440][ 97]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.03-16.42.06:441][ 97]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=2, StreamState=4
+[2026.12.03-16.42.06:447][ 97]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-16.42.06:450][ 97]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-16.42.06:455][ 97]LogUObjectHash: Compacting FUObjectHashTables data took   1.08ms
+[2026.12.03-16.42.06:692][ 97]LogSlate: External Image Picker: DecompressImage failed
+[2026.12.03-16.42.06:851][ 98]LogPlayLevel: Display: Destroying online subsystem :Context_10
