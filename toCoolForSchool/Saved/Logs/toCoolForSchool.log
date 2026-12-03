@@ -2227,3 +2227,108 @@ BUILD FAILED
 [2026.12.03-16.58.02:950][686]LogAssetRegistry: Display:   CachedAssetRegistry_0_38371EA04E17797FDDBEC9B9B740177B.bin: deleted (orphaned, unreferenced by any .ref)
 [2026.12.03-16.58.02:959][687]LogAssetRegistry: Display:   CachedAssetRegistry_0_7D90766A4C5B1F3EC3822D8B57EE5AF5.bin: deleted (orphaned, unreferenced by any .ref)
 [2026.12.03-16.58.02:959][687]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 3 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 2 orphans deleted, 0 orphans locked (kept)
+[2026.12.03-16.58.58:232][178]Cmd: DUPLICATE
+[2026.12.03-16.58.58:232][178]Cmd: ACTOR DUPLICATE
+[2026.12.03-16.59.18:829][499]Cmd: DUPLICATE
+[2026.12.03-16.59.18:829][499]Cmd: ACTOR DUPLICATE
+[2026.12.03-16.59.40:698][973]Cmd: DUPLICATE
+[2026.12.03-16.59.40:698][973]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.00.08:259][ 33]LogDerivedDataCache: C:/Users/LLamb/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:23.132 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 12316 files in 13054 folders with total size 891 MiB.
+[2026.12.03-17.00.10:925][344]Cmd: DUPLICATE
+[2026.12.03-17.00.10:926][344]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.00.39:028][559]Cmd: DUPLICATE
+[2026.12.03-17.00.39:028][559]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.01.20:468][249]Cmd: DUPLICATE
+[2026.12.03-17.01.20:468][249]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.01.48:901][545]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-17.01.48:958][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/E/9A/HINY5IT1H8M7VHUGD1PNJ5
+[2026.12.03-17.01.48:967][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/E/9A/HINY5IT1H8M7VHUGD1PNJ5
+[2026.12.03-17.01.48:967][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/HINY5IT1H8M7VHUGD1PNJ5C671B03A4621D17860A919898E5930DD.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/E/9A/HINY5IT1H8M7VHUGD1PNJ5.uasset'
+[2026.12.03-17.01.48:968][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/1/NC/YQRX75RGNVNXDHZ5LXT2SL
+[2026.12.03-17.01.48:976][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/1/NC/YQRX75RGNVNXDHZ5LXT2SL
+[2026.12.03-17.01.48:976][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/YQRX75RGNVNXDHZ5LXT2SLBEDE116A4489ECB4F7C469833C052B80.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/1/NC/YQRX75RGNVNXDHZ5LXT2SL.uasset'
+[2026.12.03-17.01.48:977][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/D/R9/WDJM5UT61B2L5LM4C4YQHN
+[2026.12.03-17.01.48:983][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/D/R9/WDJM5UT61B2L5LM4C4YQHN
+[2026.12.03-17.01.48:983][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/WDJM5UT61B2L5LM4C4YQHNBA8D21544F91BA1F3606988E106FF92C.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/D/R9/WDJM5UT61B2L5LM4C4YQHN.uasset'
+[2026.12.03-17.01.48:984][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/5/LA/WSLIJ25NFG6G07WDL1WFQC
+[2026.12.03-17.01.48:992][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/5/LA/WSLIJ25NFG6G07WDL1WFQC
+[2026.12.03-17.01.48:993][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/WSLIJ25NFG6G07WDL1WFQC3A00E6E54F0122AB5B45349BE564E2B3.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/5/LA/WSLIJ25NFG6G07WDL1WFQC.uasset'
+[2026.12.03-17.01.48:993][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/D/WL/JDIGFY47NKILB4C11XQCRY
+[2026.12.03-17.01.49:000][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/D/WL/JDIGFY47NKILB4C11XQCRY
+[2026.12.03-17.01.49:000][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/JDIGFY47NKILB4C11XQCRYAEA2B4054127CD42C7D2AF8FDCCB68B9.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/D/WL/JDIGFY47NKILB4C11XQCRY.uasset'
+[2026.12.03-17.01.49:001][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/D/LB/C0BRY86PB9L9H24S5ZAVYG
+[2026.12.03-17.01.49:009][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/D/LB/C0BRY86PB9L9H24S5ZAVYG
+[2026.12.03-17.01.49:009][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/C0BRY86PB9L9H24S5ZAVYGB660B4694A1A3C1F05518DAE67BA6A2A.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/D/LB/C0BRY86PB9L9H24S5ZAVYG.uasset'
+[2026.12.03-17.01.49:010][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/7/BA/M9OVJXLTEBSA8S8JERL2S7
+[2026.12.03-17.01.49:017][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/7/BA/M9OVJXLTEBSA8S8JERL2S7
+[2026.12.03-17.01.49:017][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/M9OVJXLTEBSA8S8JERL2S720B7AEBE4C0D17A9F5C78292A4BA499B.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/7/BA/M9OVJXLTEBSA8S8JERL2S7.uasset'
+[2026.12.03-17.01.49:019][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/9/QG/8X9AOD9RZTOPHEX1P48KPB
+[2026.12.03-17.01.49:025][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/9/QG/8X9AOD9RZTOPHEX1P48KPB
+[2026.12.03-17.01.49:025][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/8X9AOD9RZTOPHEX1P48KPB132C4FBE4419B9845320A78B56C88594.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/9/QG/8X9AOD9RZTOPHEX1P48KPB.uasset'
+[2026.12.03-17.01.49:026][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/8/GN/2GIBT4QUQVCIBZ06EYGNXW
+[2026.12.03-17.01.49:033][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/8/GN/2GIBT4QUQVCIBZ06EYGNXW
+[2026.12.03-17.01.49:033][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/2GIBT4QUQVCIBZ06EYGNXW02033BBE49511ACF8CBE8FAE0B6FE345.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/8/GN/2GIBT4QUQVCIBZ06EYGNXW.uasset'
+[2026.12.03-17.01.49:034][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/8/X6/KB6Y97O631YRB2Z041CC3H
+[2026.12.03-17.01.49:040][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/8/X6/KB6Y97O631YRB2Z041CC3H
+[2026.12.03-17.01.49:040][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/KB6Y97O631YRB2Z041CC3HA05ECD81438288F2E05E3D9F769546A6.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/8/X6/KB6Y97O631YRB2Z041CC3H.uasset'
+[2026.12.03-17.01.49:042][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/0/MH/KNZ4WNVKJLSL8LXNA9C2WG
+[2026.12.03-17.01.49:048][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/0/MH/KNZ4WNVKJLSL8LXNA9C2WG
+[2026.12.03-17.01.49:048][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/KNZ4WNVKJLSL8LXNA9C2WG35071BB04E97037F7BDA6888BC90238B.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/0/MH/KNZ4WNVKJLSL8LXNA9C2WG.uasset'
+[2026.12.03-17.01.49:050][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/B/0W/ZS4XIQAMA16XTBK2OU8K9R
+[2026.12.03-17.01.49:057][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/B/0W/ZS4XIQAMA16XTBK2OU8K9R
+[2026.12.03-17.01.49:057][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/ZS4XIQAMA16XTBK2OU8K9RC6A0837A448B4503C8FCC39D0D27463A.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/B/0W/ZS4XIQAMA16XTBK2OU8K9R.uasset'
+[2026.12.03-17.01.49:058][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/0/LR/ZTOGN5MEEU11N28NZQR0EQ
+[2026.12.03-17.01.49:064][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/0/LR/ZTOGN5MEEU11N28NZQR0EQ
+[2026.12.03-17.01.49:064][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/ZTOGN5MEEU11N28NZQR0EQ1AE5174B45C8147B3D654BA7080C3982.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/0/LR/ZTOGN5MEEU11N28NZQR0EQ.uasset'
+[2026.12.03-17.01.49:065][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/5/RS/NSUN2COK9DXZAZADV3YQP2
+[2026.12.03-17.01.49:072][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/5/RS/NSUN2COK9DXZAZADV3YQP2
+[2026.12.03-17.01.49:072][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/NSUN2COK9DXZAZADV3YQP27EE68B304129AACA78911E82865B49C1.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/5/RS/NSUN2COK9DXZAZADV3YQP2.uasset'
+[2026.12.03-17.01.49:073][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/2/4A/LQYDUB2DZP2F1ZPF69H6N6
+[2026.12.03-17.01.49:079][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/2/4A/LQYDUB2DZP2F1ZPF69H6N6
+[2026.12.03-17.01.49:079][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/LQYDUB2DZP2F1ZPF69H6N6BC514E80425E80B71112F58D5AE0970A.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/2/4A/LQYDUB2DZP2F1ZPF69H6N6.uasset'
+[2026.12.03-17.01.49:080][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/E/FS/MGVY4D8BQJYK2VNDI64NNP
+[2026.12.03-17.01.49:087][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/E/FS/MGVY4D8BQJYK2VNDI64NNP
+[2026.12.03-17.01.49:087][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/MGVY4D8BQJYK2VNDI64NNP1B27265A4604CA26436613849E1D265B.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/E/FS/MGVY4D8BQJYK2VNDI64NNP.uasset'
+[2026.12.03-17.01.49:088][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/7/RL/SWVYKW09MH1ZTGVBZKSJXL
+[2026.12.03-17.01.49:094][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/7/RL/SWVYKW09MH1ZTGVBZKSJXL
+[2026.12.03-17.01.49:094][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/SWVYKW09MH1ZTGVBZKSJXLF7473F4C4507E5C30E3FC3A121CE15AF.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/7/RL/SWVYKW09MH1ZTGVBZKSJXL.uasset'
+[2026.12.03-17.01.49:095][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/2/ZC/CXG26VA7CTGI80910PC3T9
+[2026.12.03-17.01.49:102][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/2/ZC/CXG26VA7CTGI80910PC3T9
+[2026.12.03-17.01.49:102][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/CXG26VA7CTGI80910PC3T90DAD0B1E489DEA92998E4292AA1E3211.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/2/ZC/CXG26VA7CTGI80910PC3T9.uasset'
+[2026.12.03-17.01.49:103][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/0/3D/RQMZUBEZCPT47T5OG9ET4C
+[2026.12.03-17.01.49:110][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/0/3D/RQMZUBEZCPT47T5OG9ET4C
+[2026.12.03-17.01.49:110][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/RQMZUBEZCPT47T5OG9ET4CD32726E8489E74C03795168D94834871.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/0/3D/RQMZUBEZCPT47T5OG9ET4C.uasset'
+[2026.12.03-17.01.49:111][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/8/98/GDGZTHQ5YF9XBEPN9KKEX2
+[2026.12.03-17.01.49:117][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/8/98/GDGZTHQ5YF9XBEPN9KKEX2
+[2026.12.03-17.01.49:117][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/GDGZTHQ5YF9XBEPN9KKEX21FF838FD4030B646C19AAA8EA00C3D46.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/8/98/GDGZTHQ5YF9XBEPN9KKEX2.uasset'
+[2026.12.03-17.01.49:118][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/7/5D/YYNVCR8JRJ2ZG282TWGG5U
+[2026.12.03-17.01.49:125][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/7/5D/YYNVCR8JRJ2ZG282TWGG5U
+[2026.12.03-17.01.49:125][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/YYNVCR8JRJ2ZG282TWGG5UC953ECFF48AEEC3D0EB0609617AF75E6.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/7/5D/YYNVCR8JRJ2ZG282TWGG5U.uasset'
+[2026.12.03-17.01.49:126][545]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/0/PC/8XCT1QI0KPQEY82QW19B4N
+[2026.12.03-17.01.49:132][545]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/0/PC/8XCT1QI0KPQEY82QW19B4N
+[2026.12.03-17.01.49:132][545]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/8XCT1QI0KPQEY82QW19B4N664CA81D45B36C0104724AB0FE4971D6.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/0/PC/8XCT1QI0KPQEY82QW19B4N.uasset'
+[2026.12.03-17.01.49:141][545]LogFileHelpers: InternalPromptForCheckoutAndSave took 239.465 ms
+[2026.12.03-17.01.49:206][545]LogContentValidation: Enabled validators:
+[2026.12.03-17.01.49:207][545]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-17.01.49:207][545]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-17.01.49:207][545]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-17.01.49:207][545]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-17.01.49:207][545]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-17.01.49:207][545]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-17.01.49:207][545]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-17.01.49:207][545]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-17.01.49:207][545]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-17.01.49:207][545]LogContentValidation: Display: Starting to validate 1 assets (22 associated objects such as actors)
+[2026.12.03-17.01.49:207][545]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-17.01.49:207][545]AssetCheck: /Game/MainMap Validating asset
+[2026.12.03-17.01.49:207][545]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-17.01.49:218][545]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/SourceControl/UncontrolledChangelists.json
