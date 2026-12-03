@@ -2332,3 +2332,170 @@ BUILD FAILED
 [2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.12.03-17.01.49:207][545]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
 [2026.12.03-17.01.49:218][545]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.03-17.03.14:019][908]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 324.851501
+[2026.12.03-17.03.15:020][911]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-17.03.15:020][911]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 325.522308, Update Interval: 349.214752
+[2026.12.03-17.04.33:483][283]Cmd: DUPLICATE
+[2026.12.03-17.04.33:483][283]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.04.36:387][566]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 4D5D3D2C430F8E12960E0BB5F5CB8831 (172.18.51.26:65129)
+[2026.12.03-17.04.37:120][652]Cmd: DUPLICATE
+[2026.12.03-17.04.37:120][652]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.04.50:303][213]Cmd: DUPLICATE
+[2026.12.03-17.04.50:303][213]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.05.12:484][785]Cmd: DUPLICATE
+[2026.12.03-17.05.12:484][785]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.05.24:673][180]Cmd: DUPLICATE
+[2026.12.03-17.05.24:673][180]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.06.46:265][656]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.03-17.06.46:273][656]LogContentBundle: [MainMap(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.03-17.06.46:273][656]LogWorldPartition: Display: GenerateStreaming for 'MainMap' started...
+[2026.12.03-17.06.46:275][656]LogWorldPartition: Display: GenerateStreaming for 'MainMap' took 1.877 ms
+[2026.12.03-17.06.46:275][656]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.03-17.06.46:275][656]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.03-17.06.46:275][656]LogPlayLevel: Display: Creating online subsystem for client :Context_3
+[2026.12.03-17.06.46:278][656]LogOnline: OSS: Created online subsystem instance for: :Context_3
+[2026.12.03-17.06.46:298][657]LogPlayLevel: Creating play world package: /Game/UEDPIE_0_MainMap
+[2026.12.03-17.06.46:315][657]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.03-17.06.46:316][657]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 251 us
+[2026.12.03-17.06.46:318][657]LogPlayLevel: PIE: StaticDuplicateObject took: (0.019383s)
+[2026.12.03-17.06.46:318][657]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/MainMap.MainMap to /Game/UEDPIE_0_MainMap.MainMap (0.019438s)
+[2026.12.03-17.06.46:364][657]LogUObjectHash: Compacting FUObjectHashTables data took   0.52ms
+[2026.12.03-17.06.46:366][657]LogChaosDD: Creating Chaos Debug Draw Scene for world MainMap
+[2026.12.03-17.06.46:367][657]LogWorldPartition: ULevel::OnLevelLoaded(MainMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.03-17.06.46:367][657]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.03-17.06.46:367][657]LogWorldPartition: UWorldPartition::Initialize : World = /Game/UEDPIE_0_MainMap.MainMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.03-17.06.46:367][657]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.03-17.06.46:369][657]LogWorldPartition: Display: WorldPartition initialize took 1.959 ms (total: 2.38 sec)
+[2026.12.03-17.06.46:369][657]LogPlayLevel: PIE: World Init took: (0.003863s)
+[2026.12.03-17.06.46:369][657]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.12.03-17.06.46:369][657]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.03-17.06.46:369][657]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.03-17.06.46:369][657]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.03-17.06.46:369][657]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.03-17.06.46:369][657]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.03-17.06.46:369][657]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.03-17.06.46:369][657]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.03-17.06.46:369][657]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.03-17.06.46:369][657]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.03-17.06.46:369][657]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.03-17.06.46:369][657]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.03-17.06.46:369][657]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.03-17.06.46:369][657]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.03-17.06.46:375][657]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Realtek Digital Output (Realtek(R) Audio)'
+[2026.12.03-17.06.46:376][657]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Realtek Digital Output (Realtek(R) Audio)'
+[2026.12.03-17.06.46:377][657]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='DELL U2422H (NVIDIA High Definition Audio)'
+[2026.12.03-17.06.46:381][657]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.03-17.06.46:381][657]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.03-17.06.46:381][657]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.03-17.06.46:381][657]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.03-17.06.46:386][657]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.03-17.06.46:386][657]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.03-17.06.46:386][657]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.03-17.06.46:386][657]LogAudioMixer: Display: Using Audio Hardware Device Realtek Digital Output (Realtek(R) Audio)
+[2026.12.03-17.06.46:386][657]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.03-17.06.46:386][657]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.03-17.06.46:386][657]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.03-17.06.46:387][657]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.12.03-17.06.46:388][657]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.12.03-17.06.46:389][657]LogInit: FAudioDevice initialized with ID 2.
+[2026.12.03-17.06.46:389][657]LogAudio: Display: Audio Device (ID: 2) registered with world 'MainMap'.
+[2026.12.03-17.06.46:389][657]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.03-17.06.46:391][657]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.06.46:393][657]LogStreaming: Display: FlushAsyncLoading(594): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.03-17.06.46:902][657]LogStaticMesh: Display: Building static mesh S_1_Unit_Sphere (Required Memory Estimate: 0.325421 MB)...
+[2026.12.03-17.06.46:916][657]LogStaticMesh: Built static mesh [0.01s] /Engine/ArtTools/RenderToTexture/Meshes/S_1_Unit_Sphere.S_1_Unit_Sphere
+[2026.12.03-17.06.46:949][657]LogLoad: Game class is 'RenderToTexture_Game_C'
+[2026.12.03-17.06.46:950][657]LogWorld: Bringing World /Game/UEDPIE_0_MainMap.MainMap up for play (max tick rate 0) at 2026.12.03-12.06.46
+[2026.12.03-17.06.46:950][657]LogWorld: Bringing up level for play took: 0.000642
+[2026.12.03-17.06.46:950][657]LogWindows: WindowsPlatformFeatures enabled
+[2026.12.03-17.06.46:950][657]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.03-17.06.46:952][657]LogModuleManager: InternalLoadLibrary: 'Voice' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-Voice.dll')
+[2026.12.03-17.06.46:952][657]LogModuleManager: InternalLoadLibrary: 'MovieSceneCapture' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-MovieSceneCapture.dll')
+[2026.12.03-17.06.47:021][657]LogGameMode: Display: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.03-17.06.47:022][657]LogGameState: Match State Changed from EnteringMap to WaitingToStart
+[2026.12.03-17.06.47:022][657]LogGameMode: Display: Match State Changed from WaitingToStart to InProgress
+[2026.12.03-17.06.47:023][657]LogGameState: Match State Changed from WaitingToStart to InProgress
+[2026.12.03-17.06.47:023][657]PIE: Server logged in
+[2026.12.03-17.06.47:024][657]PIE: Play in editor total start time 0.751 seconds.
+[2026.12.03-17.06.47:048][657]LogSlate: Display: Font face '../../Content/Slate/Fonts/Roboto-Bold.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.03-17.06.47:072][658]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.03-17.07.01:223][353]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.03-17.07.03:123][577]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.07.03:123][577]LogWorld: BeginTearingDown for /Game/UEDPIE_0_MainMap
+[2026.12.03-17.07.03:123][577]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.03-17.07.03:126][577]LogWorld: UWorld::CleanupWorld for MainMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.07.03:126][577]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.07.03:126][577]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/UEDPIE_0_MainMap.MainMap
+[2026.12.03-17.07.03:127][577]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.03-17.07.03:129][577]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.07.03:148][577]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.03-17.07.03:148][577]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.03-17.07.03:148][577]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=2, StreamState=4
+[2026.12.03-17.07.03:154][577]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-17.07.03:164][577]LogUObjectHash: Compacting FUObjectHashTables data took   0.48ms
+[2026.12.03-17.07.03:217][578]LogPlayLevel: Display: Destroying online subsystem :Context_3
+[2026.12.03-17.07.12:034][544]Cmd: DUPLICATE
+[2026.12.03-17.07.12:034][544]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.07.47:407][538]Cmd: DUPLICATE
+[2026.12.03-17.07.47:407][538]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.08.12:088][402]Cmd: DUPLICATE
+[2026.12.03-17.08.12:088][402]Cmd: ACTOR DUPLICATE
+[2026.12.03-17.08.37:220][278]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-17.08.37:262][278]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/9/WK/7XB00DHP636SF48YRDMDWE
+[2026.12.03-17.08.37:269][278]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/9/WK/7XB00DHP636SF48YRDMDWE
+[2026.12.03-17.08.37:269][278]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/7XB00DHP636SF48YRDMDWE0418D84C4C23C0DB509365979279E5DB.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/9/WK/7XB00DHP636SF48YRDMDWE.uasset'
+[2026.12.03-17.08.37:271][278]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/A/1X/1N7XIJRCG7PB9HFNZM9FQM
+[2026.12.03-17.08.37:278][278]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/A/1X/1N7XIJRCG7PB9HFNZM9FQM
+[2026.12.03-17.08.37:278][278]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/1N7XIJRCG7PB9HFNZM9FQM60E3A1AF439E0DC2A859C18FDD46EC60.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/A/1X/1N7XIJRCG7PB9HFNZM9FQM.uasset'
+[2026.12.03-17.08.37:278][278]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/0/2H/L338MUYMGQLH64E8ZEHCP9
+[2026.12.03-17.08.37:285][278]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/0/2H/L338MUYMGQLH64E8ZEHCP9
+[2026.12.03-17.08.37:285][278]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/L338MUYMGQLH64E8ZEHCP97122D8604AFB5A5177AD468A2A9B315C.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/0/2H/L338MUYMGQLH64E8ZEHCP9.uasset'
+[2026.12.03-17.08.37:286][278]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/A/4U/6SZNHKI4PHED520F92Q0DN
+[2026.12.03-17.08.37:292][278]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/A/4U/6SZNHKI4PHED520F92Q0DN
+[2026.12.03-17.08.37:292][278]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/6SZNHKI4PHED520F92Q0DNBAE88515437A24F4B4D9E9B43DFC75B4.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/A/4U/6SZNHKI4PHED520F92Q0DN.uasset'
+[2026.12.03-17.08.37:293][278]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/D/AH/EWB6B1Q1WXF6GMTDY6M8UV
+[2026.12.03-17.08.37:299][278]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/D/AH/EWB6B1Q1WXF6GMTDY6M8UV
+[2026.12.03-17.08.37:299][278]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/EWB6B1Q1WXF6GMTDY6M8UVE1B3F5764D836A3509EC7A8100CE240C.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/D/AH/EWB6B1Q1WXF6GMTDY6M8UV.uasset'
+[2026.12.03-17.08.37:301][278]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/3/AM/UF4YZ2QWVPG6GKUAJOFV1K
+[2026.12.03-17.08.37:307][278]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/3/AM/UF4YZ2QWVPG6GKUAJOFV1K
+[2026.12.03-17.08.37:307][278]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/UF4YZ2QWVPG6GKUAJOFV1K493D24A442FC23123878A3A40123FACC.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/3/AM/UF4YZ2QWVPG6GKUAJOFV1K.uasset'
+[2026.12.03-17.08.37:308][278]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/2/PQ/F819ILECZMMZKZQRRSTOGQ
+[2026.12.03-17.08.37:314][278]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/2/PQ/F819ILECZMMZKZQRRSTOGQ
+[2026.12.03-17.08.37:314][278]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/F819ILECZMMZKZQRRSTOGQ1E30F897484AFDB5A847978318BFCE66.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/2/PQ/F819ILECZMMZKZQRRSTOGQ.uasset'
+[2026.12.03-17.08.37:315][278]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/9/90/FONG08YBJVT3LYB1WWU654
+[2026.12.03-17.08.37:322][278]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/9/90/FONG08YBJVT3LYB1WWU654
+[2026.12.03-17.08.37:322][278]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/FONG08YBJVT3LYB1WWU65456653DAA439CA330FED1BDB031FE5B9C.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/9/90/FONG08YBJVT3LYB1WWU654.uasset'
+[2026.12.03-17.08.37:323][278]LogFileHelpers: Saving Package: /Game/__ExternalActors__/MainMap/4/ML/DBXN7F3WS81GU9J4QISESC
+[2026.12.03-17.08.37:329][278]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/MainMap/4/ML/DBXN7F3WS81GU9J4QISESC
+[2026.12.03-17.08.37:329][278]LogSavePackage: Moving '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/DBXN7F3WS81GU9J4QISESC10AAA5BA4BB97D57852A50A74BC0C684.tmp' to '../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Content/__ExternalActors__/MainMap/4/ML/DBXN7F3WS81GU9J4QISESC.uasset'
+[2026.12.03-17.08.37:337][278]LogFileHelpers: InternalPromptForCheckoutAndSave took 117.600 ms (total: 357.066 ms)
+[2026.12.03-17.08.37:393][278]LogContentValidation: Enabled validators:
+[2026.12.03-17.08.37:393][278]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-17.08.37:393][278]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-17.08.37:393][278]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-17.08.37:393][278]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-17.08.37:393][278]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-17.08.37:393][278]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-17.08.37:393][278]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-17.08.37:393][278]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-17.08.37:393][278]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-17.08.37:393][278]LogContentValidation: Display: Starting to validate 1 assets (9 associated objects such as actors)
+[2026.12.03-17.08.37:393][278]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-17.08.37:393][278]AssetCheck: /Game/MainMap Validating asset
+[2026.12.03-17.08.37:394][278]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-17.08.37:394][278]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-17.08.37:394][278]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-17.08.37:394][278]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.03-17.08.37:394][278]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-17.08.37:394][278]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-17.08.37:394][278]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-17.08.37:394][278]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-17.08.37:394][278]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-17.08.37:394][278]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-17.08.37:409][278]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/LLamb/Documents/GitHub/toCoolForSchoolUnreal/THIS ONE/toCoolForSchoolUnreal/toCoolForSchool/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.03-17.08.43:022][949]LogUdpMessaging: Display: FUdpMessageProcessor::UpdateKnownNodes: Removing Node 5B35F0CE41B3E9562B6D4490F87A016C (172.18.51.30:49816)
+[2026.12.03-17.09.06:855][466]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 677.690430
+[2026.12.03-17.09.07:856][469]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.03-17.09.07:856][469]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 678.356689, Update Interval: 347.998901
